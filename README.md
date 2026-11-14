@@ -87,7 +87,7 @@ I also have a background in digital design and data technologies, which gives me
 ## 🤝 Connect With Me
 
 📧 **Email**  
-gaspare_tocci@yahoo.it
+gaspare.digitalprojects@gmail.com
 
 🔗 **LinkedIn**  
 https://www.linkedin.com/in/gaspare-tocci-928496112
