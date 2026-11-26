@@ -1,111 +1,26 @@
-# ⚡ Gaspare Tocci
+# Gaspare Tocci
 
-### Web Developer • Front-End • CMS & Website Administration
+## Junior Web Developer · Front-End · CMS and Website Support
 
-📍 London, UK
+London, UK · Seeking fully remote employment
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gaspare-tocci/">
-    <img src="https://img.shields.io/badge/LinkedIn-00F5FF?style=for-the-badge&logo=linkedin&logoColor=black" />
-  </a>
-  <a href="https://github.com/Riello76">
-    <img src="https://img.shields.io/badge/GitHub-CB5FFF?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://riello76.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-FF2A6D?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+I build and maintain responsive websites and structured CMS content. I volunteer as Web Developer Leader at Infectious Disease Alliance, where my work includes Wix CMS, practical JavaScript/Velo, dynamic pages, search, filters, content checks and website troubleshooting.
 
----
+### Selected practical work
 
-## 🌐 About Me
+- **IDA websites:** reusable committee content and a Team page with search, department filters and conditional profile links.
+- **IDPJ journal:** OJS website improvements and a Careers page connected to Google Sheets for HR-managed vacancy updates. Organisation code and private data are not published here.
+- **Personal portfolio:** HTML pages and sections written from scratch, with responsive CSS and JavaScript/optimisation developed with AI assistance under my direction.
+- **WordPress:** an ongoing website project using Kadence and ACF, without claiming a completed commercial deployment.
 
-I'm a Web Developer focused on building and maintaining practical, responsive websites and digital experiences.
+### Tools
 
-I built my personal portfolio from scratch, writing all HTML pages and sections myself and publishing it on GitHub Pages.
+HTML5 · CSS3 · practical JavaScript/Velo · Wix CMS · Wix Classic · Wix Studio project work · Git · GitHub · VS Code · Browser DevTools
 
-My experience includes front-end development, CMS management, dynamic pages, responsive layouts and website administration, with hands-on experience working on real-world web projects.
+Supporting skills: Figma, GIMP, Inkscape, Canva, Filmora and OBS Studio. Excel, SQL, Python, Power BI and Tableau repositories represent training projects, not professional analytics experience.
 
-I also have a background in digital design and data technologies, which gives me a practical and analytical approach to problem-solving and continuous improvement.
+### Explore
 
----
-
-## 🚀 Tech Stack
-
-### 💻 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-FF2A6D?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-00F5FF?style=for-the-badge&logo=css3&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-CB5FFF?style=for-the-badge&logo=javascript&logoColor=white)
-
-### 🧩 CMS & Development Tools
-
-![Wix](https://img.shields.io/badge/Wix-000000?style=for-the-badge&logo=wix&logoColor=white)
-![Git](https://img.shields.io/badge/Git-FF2A6D?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-CB5FFF?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-00F5FF?style=for-the-badge&logo=visualstudiocode&logoColor=black)
-
-### 🎨 Design & Creative Tools
-
-![Figma](https://img.shields.io/badge/Figma-00F5FF?style=for-the-badge&logo=figma&logoColor=black)
-![Inkscape](https://img.shields.io/badge/Inkscape-FF2A6D?style=for-the-badge&logo=inkscape&logoColor=white)
-![GIMP](https://img.shields.io/badge/GIMP-CB5FFF?style=for-the-badge&logo=gimp&logoColor=white)
-
-### 🎬 Multimedia & Content Creation
-
-![Filmora](https://img.shields.io/badge/Filmora-FF2A6D?style=for-the-badge&logo=wondershare&logoColor=white)
-![OBS Studio](https://img.shields.io/badge/OBS%20Studio-CB5FFF?style=for-the-badge&logo=obsstudio&logoColor=white)
-
----
-
-## 📂 Featured Areas
-
-🔹 Responsive Web Development
-
-🔹 Front-End Development
-
-🔹 CMS & Website Administration
-
-🔹 UI / UX Design
-
-🔹 Graphic Design & Branding
-
-🔹 Video Editing & Digital Content
-
----
-
-## 🎯 Current Focus
-
-* Developing and maintaining responsive websites
-* Working with CMS platforms and dynamic web content
-* Improving front-end development and UI/UX skills
-* Building practical web projects and expanding my professional experience
-* Seeking opportunities in Web Development, Front-End Development and Website Administration
-
----
-
-## 🤝 Connect With Me
-
-📧 **Email**  
-gaspare.digitalprojects@gmail.com
-
-🔗 **LinkedIn**  
-https://www.linkedin.com/in/gaspare-tocci-928496112
-
-🌐 **Portfolio**  
-https://riello76.github.io/
-
-💻 **GitHub**  
-https://github.com/Riello76
-
----
-
-### ⚡ Building Digital Experiences Through Development, Design & Creativity
-
-💻 **GitHub**
-https://github.com/Riello76
-
----
-
-### ⚡ Building Digital Experiences Through Development, Design & Creativity
-
+- [Portfolio](https://riello76.github.io/)
+- [LinkedIn](https://uk.linkedin.com/in/gaspare-tocci-928496112)
+- Email: gaspare.digitalprojects@gmail.com
