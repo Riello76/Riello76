@@ -4,7 +4,7 @@
 
 London, UK · Seeking fully remote employment
 
-I build and maintain responsive websites and structured CMS content. Since 14 December 2026, I have volunteered as Web Developer & Designer with Infectious Disease Policy Journal (IDPJ), an initiative of Infectious Disease Alliance (IDA). My work focuses on Open Journal Systems (OJS) development and administration. I previously progressed to Web Developer Leader at IDA, working with Wix CMS and JavaScript/Velo.
+I build and maintain responsive websites and structured CMS content. I volunteer as Web Development Lead & Designer for the Infectious Disease Policy Journal (IDPJ), an initiative of Infectious Disease Alliance (IDA). I moved to the journal team on 14 December 2026 after serving as Web Developer Leader at IDA. I lead technical work on Open Journal Systems (OJS), with a focus on editorial workflows, responsive administration and accessible publishing.
 
 ### Selected practical work
 
