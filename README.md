@@ -8,8 +8,8 @@ I build and maintain responsive websites and structured CMS content. Since 14 De
 
 ### Selected practical work
 
-- **IDA websites:** reusable committee content and a Team page with search, department filters and conditional profile links.
-- **IDPJ journal:** configured and tested ORCID account linking. Earlier work during my IDA role included a PHP analytics plugin, responsive OJS administration, submission workflow improvements and a Careers page connected to Google Sheets for HR-managed vacancy updates.
+- **IDA websites:** reusable committee content, a Team page with search and filters, and an earlier journal Careers page connected to Google Sheets for HR-managed updates.
+- **Infectious Disease Policy Journal (IDA):** Built a private PHP analytics plugin and made the OJS administration dashboard usable on mobile by authorised staff. Improved article submissions, added accessible reading controls, and tested ORCID account linking and Google Drive and Dropbox uploads. Current work includes multilingual article narration and a footer redesign awaiting artwork. [Read the case study](https://riello76.github.io/pages/curriculum/curriculum.html#idpj-experience).
 - **Personal portfolio:** HTML pages and sections written from scratch, with responsive CSS and JavaScript/optimisation developed with AI assistance under my direction.
 - **WordPress:** an ongoing website project using Kadence and ACF, without claiming a completed commercial deployment.
 
